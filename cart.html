@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadCart()">
+
+<header>
+  <h1>Your Cart</h1>
+  <nav>
+    <a href="index.html">Continue Shopping</a>
+  </nav>
+</header>
+
+<main>
+  <table>
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody id="cart-items"></tbody>
+  </table>
+
+  <h3>Total: <span id="total">$0.00</span></h3>
+
+  <button onclick="clearCart()">Clear Cart</button>
+  <button disabled>Checkout (Coming Soon)</button>
+</main>
+
+<footer>
+  Secure checkout coming soon
+</footer>
+
+<script src="cart.js"></script>
+</body>
+</html>
